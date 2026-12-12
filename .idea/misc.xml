@@ -5,6 +5,16 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/backend/identity-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/discovery-server/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/catalogue-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/booking-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/appointment-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/lab-operations-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/notification-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/payment-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/queue-service/pom.xml" />
+        <option value="$PROJECT_DIR$/backend/report-service/pom.xml" />
       </list>
     </option>
   </component>
