@@ -5,6 +5,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import com.precisionpath.identity.exception.PatientProfileNotFoundException;
 
 import java.util.Map;
 
@@ -38,5 +39,13 @@ public class GlobalExceptionHandler {
 
         return ResponseEntity.badRequest()
                 .body(Map.of("message", message));
+    }
+
+    @ExceptionHandler(PatientProfileNotFoundException.class)
+    public ResponseEntity<?> handleProfileNotFound(
+            PatientProfileNotFoundException ex) {
+
+        return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                .body(Map.of("message", ex.getMessage()));
     }
 }
